@@ -1,0 +1,39 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+
+    resolutionStrategy {
+        eachPlugin {
+
+            // Android Gradle Plugin
+            if (requested.id.id == 'com.android.application') {
+                useModule('com.android.tools.build:gradle:8.4.1')
+            }
+
+            // Kotlin Android plugin (совместим с Compose Compiler 1.5.14)
+            if (requested.id.id == 'org.jetbrains.kotlin.android') {
+                useModule('org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.24')
+            }
+
+            // Kotlin Compose Compiler BOM
+            if (requested.id.id == 'org.jetbrains.kotlin.plugin.compose') {
+                useModule('org.jetbrains.kotlin:kotlin-compose-compiler-plugin-bom:1.5.14')
+            }
+        }
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://jitpack.io' }
+    }
+}
+
+rootProject.name = "Sushi"
+include ':app'

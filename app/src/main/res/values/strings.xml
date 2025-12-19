@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Fat Ninja</string>
+    <string name="logo">logo</string>
+    <string name="product_image_desc">Изображение продукта</string>
+    <string name="title_activity_product_page">ProductPage</string>
+    <string name="user">User</string>
+    <string name="profile_icon">profile icon</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+
+</resources>

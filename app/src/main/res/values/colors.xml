@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#D3D3D3</color>
+    <color name="header">#808080 </color>
+    <color name="bottom_nav">#808080 </color>
+    <color name="Text">#FF000000</color>
+    <color name="iconColor">#909090</color>
+    <color name="coral">#FF7F50</color>
+    <color name="border">#808080</color>
+    <color name="productCard">#323232</color>
+    <color name="priceColor">#FFFFFFFF</color>
+    <color name="cartBtnBg">#FF6F00</color>
+    <color name="accent">#FF5722</color>
+    <color name="cartBtnTint">#FFFFFFFF</color>
+    <color name="textSecondary">#80000000</color>
+    <color name="divider">#1F000000</color>
+    <color name="error">#FF3B30</color>
+    <color name="nav_unselected">#9E9E9E</color>
+    <color name="hint_color">#888888</color>
+    <color name="ProfileContainer_background">#FFFAFA</color>
+
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#F44336</color>
+    <color name="green">#4CAF50</color>
+    <color name="gray">#5E5B5B</color>
+</resources>
